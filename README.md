@@ -1,25 +1,13 @@
 # The Cube
 
-A clean and organized project repository by **Kunal Sharma**.
+A browser-based 3D Rubik’s Cube puzzle. Rotate the cube, turn its layers, and try to beat your best time.
 
-## Overview
+## Play locally
 
-This repository contains code and resources for **The-cube**.
+Open [The Cube/index.html](The%20Cube/index.html) in a browser. The game loads Three.js from a CDN, so the browser needs an internet connection.
 
-## Project Structure
+The site files live in `The Cube/`. The root [Vercel configuration](vercel.json) serves that directory.
 
-- Source code and project files are organized in this repository.
-- Documentation and examples (if available) are included for reference.
+## Credits
 
-## Getting Started
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/kakashi-hatake070/The-cube.git
-   ```
-2. Open the folder and follow project-specific files/instructions.
-
-## Author
-
-- **Kunal Sharma**  
-  GitHub: [@kakashi-hatake070](https://github.com/kakashi-hatake070)
+Original cube game by [Boris Šehovac](https://codepen.io/bsehovac/pen/EMyWVv).
